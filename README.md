@@ -6,19 +6,15 @@ This project features an interactive Power BI dashboard designed to analyze Blin
 ---
 
 ## 📁 Project Structure
-```tree
-BLINKIT SALES ANALYSIS/
-├── BlinkIT Grocery Data.csv   # Cleaned transactional source dataset (8,523 rows)
-├── Blinkit.pbix               # Interactive Power BI Dashboard project file
-├── Blinkit Analysis.pptx      # Presentation slides highlighting business insights
-├── .gitignore                 # Excludes temporary Excel and Power BI lock files
-└── Images/                    # Screenshot assets of dashboard KPI cards
-    ├── Sales.png
-    ├── Avg Sales.png
-    ├── Items.png
-    ├── rating (1).png
-    └── background kpi.png
-```
+
+| File | Description |
+| :--- | :--- |
+| `BlinkIT Grocery Data.csv` | Cleaned transactional source dataset containing 8,523 rows. |
+| `Blinkit.pbix` | Power BI dashboard file visualizing key sales and performance metrics. |
+| `Blinkit Analysis.pptx` | PowerPoint presentation deck detailing executive insights. |
+| `.gitignore` | Configuration file to exclude temporary lock and system files. |
+| `README.md` | Project overview and documentation. |
+| `Images/` | Directory containing visual assets of the dashboard KPI cards. |
 
 ---
 
