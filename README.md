@@ -34,8 +34,23 @@ An interactive Power BI dashboard analyzing Blinkit's retail sales performance, 
 
 ---
 
-## 🛠️ How to Use
+## 📋 Data Source & Attributes
+* **Source**: Transactional dataset (`BlinkIT Grocery Data.csv`) consisting of 8,523 entries.
+* **Key Fields**: Item Identifier, Weight, Fat Content, Visibility, Type, Outlet Identifier, Size, Location Tier, Store Type, Year, Sales, and Customer Rating.
 
-1. **Power BI Dashboard**: Open [Blinkit.pbix](Blinkit.pbix) in Power BI Desktop to interact with dashboard filters.
-2. **Slides**: View the presentation deck [Blinkit Analysis.pptx](Blinkit Analysis.pptx) for summarized business takeaways.
-3. **Data**: Access the raw transactional dataset in [BlinkIT Grocery Data.csv](BlinkIT%20Grocery%20Data.csv).
+---
+
+## 🛠️ Requirements & Usage
+
+### Requirements
+* **Power BI Desktop** (for running and viewing the `.pbix` dashboard)
+* **Microsoft PowerPoint** or compatible viewer (for the `.pptx` presentation deck)
+
+### Usage
+1. Open [Blinkit.pbix](Blinkit.pbix) in Power BI Desktop to interact with dashboard filters.
+2. View [Blinkit Analysis.pptx](Blinkit Analysis.pptx) for a high-level summary deck of takeaways.
+
+---
+
+## 👤 Author
+* **mishr**
