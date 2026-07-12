@@ -5,7 +5,7 @@ This repository contains a Power BI dashboard of Blinkit Sales Analysis to answe
 ---
 
 ### 🏷️ Skills-Tags
-`Strategic Insights` | `DAX` | `Power BI` | `Data Cleaning` | `Data Visualization`
+`Strategic Insights` | `DAX` | `Power BI` | `Data Cleaning` | `Data Visualization` | `Retail Analytics`
 
 ---
 
@@ -17,34 +17,43 @@ This repository contains a Power BI dashboard of Blinkit Sales Analysis to answe
 ---
 
 ## 📖 Table of Contents
-1. [Introduction](#1-introduction)
-2. [Process](#2-process)
+1. [Project Overview](#1-project-overview)
+2. [Key Features](#2-key-features)
+3. [Process](#3-process)
    * [Data Cleaning & Standardization](#data-cleaning--standardization)
    * [Data Modeling & DAX](#data-modeling--dax)
    * [Visualizations & Dashboard Design](#visualizations--dashboard-design)
-3. [Finished Project Preview](#3-finished-project-preview)
-4. [Overview of Data](#4-overview-of-data)
-5. [Questions to Answer](#5-questions-to-answer)
-6. [Insights & Findings](#6-insights--findings)
-7. [Recommendations & Business Strategies](#7-recommendations--business-strategies)
-8. [Project Learnings](#8-project-learnings)
-9. [How to Run / Installation](#9-how-to-run--installation)
+4. [Finished Project Preview](#4-finished-project-preview)
+5. [Overview of Data & Data Sources](#5-overview-of-data--data-sources)
+6. [Questions to Answer](#6-questions-to-answer)
+7. [Findings & Insights](#7-findings--insights)
+8. [Recommendations & Business Strategies](#8-recommendations--business-strategies)
+9. [Project Learnings](#9-project-learnings)
+10. [How to Use the Dashboard](#10-how-to-use-the-dashboard)
+11. [Future Enhancements](#11-future-enhancements)
+12. [Contributors](#12-contributors)
 
 ---
 
-## 1. Introduction
+## 1. Project Overview
 
-### About Blinkit
 Blinkit (formerly Grofers) is India's pioneer instant commerce platform, delivering groceries, fresh fruits, vegetables, and daily essentials to customers' doorsteps in minutes. 
 
-### Why I Chose This Project
-Retail and quick-commerce industries generate massive transaction volumes. I chose this project to improve my dashboard creation, data cleaning, and business analysis skills. Using transactional and outlet data, I focused on extracting actionable metrics to recommend optimization strategies for sales and customer satisfaction.
-
-* **Overall Goal**: "Identify key sales drivers, evaluate outlet characteristics, and recommend strategies to maximize revenue and customer satisfaction."
+The objective of this project is to analyze historical sales transactions across various outlet sizes, locations, and categories to extract actionable insights. By examining customer ratings and store performance metrics, this project recommends business strategies to improve retail operations, optimize inventory, and enhance overall profitability.
 
 ---
 
-## 2. Process
+## 2. Key Features
+
+* **Interactive Retail Filters**: Dynamically slice metrics by Item Type, Fat Content, Outlet Size, Outlet Location, and Outlet Type.
+* **Core KPI Analytics**: Real-time tracking of Total Sales ($1.20M), Average Sales per item ($140.99), Items Sold (8,523), and Average Rating (3.97 out of 5).
+* **Category Breakdown Matrix**: Heatmap and rating grid across 16 different grocery segments (e.g. Fruits, Snacks, Household).
+* **Outlet Performance Gauges**: High-resolution comparisons of store format (Grocery vs. Supermarket Types) and geographical tiers.
+* **Timeline Revenue Trend**: Analysis of outlet performance based on the year of establishment.
+
+---
+
+## 3. Process
 
 ### Data Cleaning & Standardization
 The source dataset (`BlinkIT Grocery Data.csv`) had minor inconsistencies that required cleaning before building visuals:
@@ -61,7 +70,7 @@ The source dataset (`BlinkIT Grocery Data.csv`) had minor inconsistencies that r
 
 ---
 
-## 3. Finished Project Preview
+## 4. Finished Project Preview
 
 Below is the layout of the primary KPI metrics from the completed dashboard:
 
@@ -73,19 +82,17 @@ Below is the layout of the primary KPI metrics from the completed dashboard:
 
 ---
 
-## 4. Overview of Data
+## 5. Overview of Data & Data Sources
 
-The analysis utilizes a dataset of **8,523 retail transactions** containing the following attributes:
+The analysis utilizes a dataset of **8,523 retail transactions** representing Blinkit's retail data:
 
-* **Item Identifier**: Unique SKU representing the item.
-* **Item Weight & Visibility**: Physical metrics and visual display share in-store.
-* **Item Type & Fat Content**: Product classifications (16 types; Low Fat vs. Regular).
-* **Outlet Details**: Identifier, size (Small, Medium, High), location tier (Tier 1/2/3), and establishment year.
-* **Total Sales & Rating**: Financial and customer feedback outcomes.
+* **Source**: Raw dataset containing 12 attributes including item visibility, weight, sales, rating, and outlet details.
+* **Item Characteristics**: SKU identifier, weight, display share, category type, and fat content option.
+* **Outlet Characteristics**: Size (Small, Medium, High), region (Tier 1/2/3), format (Grocery, Supermarket), and opening year.
 
 ---
 
-## 5. Questions to Answer
+## 6. Questions to Answer
 
 1. What is the total revenue generated, and what is the average value per item transaction?
 2. Which product categories (Item Types) drive the highest sales volume?
@@ -95,7 +102,7 @@ The analysis utilizes a dataset of **8,523 retail transactions** containing the 
 
 ---
 
-## 6. Insights & Findings
+## 7. Findings & Insights
 
 ### Executive KPI Summary
 * **Total Sales**: $1,201,681.48
@@ -103,27 +110,23 @@ The analysis utilizes a dataset of **8,523 retail transactions** containing the 
 * **Total Items Sold**: 8,523
 * **Average Customer Rating**: 3.97 / 5.00
 
-### Detailed Breakdowns
+### Category Performance
+* **Top Revenue Pillars**: **Fruits and Vegetables** leads with **$178.1K** in sales across 1,232 items, followed closely by **Snack Foods** with **$175.4K** across 1,200 items. Combined, these account for **~29.4%** of total revenue.
+* **Niche & High Rated**: **Meat** has the highest average rating at **4.02 / 5.00**, indicating high customer satisfaction, while Breads have the lowest at **3.88 / 5.00**.
 
-#### Sales by Item Type (Top Categories)
-* **Fruits and Vegetables** leads with **$178.1K** in sales across 1,232 items.
-* **Snack Foods** follows closely with **$175.4K** across 1,200 items.
-* **Household** ($136.0K) and **Frozen Foods** ($118.6K) also represent primary revenue pillars.
-* **Meat** has the highest average rating at **4.02 / 5.00**, while Breads have the lowest at **3.88 / 5.00**.
-
-#### Consumer Fat Content Preference
-* **Low Fat** items dominate purchasing behavior, contributing **$776.3K (64.6%)** of total sales.
-* **Regular** items contribute **$425.4K (35.4%)** of sales.
+### Consumer Fat Content Preference
+* **Health Preference**: **Low Fat** items dominate purchasing behavior, contributing **$776.3K (64.6%)** of total sales.
+* **Regular Fat**: Contributes **$425.4K (35.4%)** of sales.
 * Transaction sizes are uniform across both groups: Low Fat averages $140.71, while Regular averages $141.50.
 
-#### Outlet Characteristics & Performance
+### Outlet Performance
 * **Location Tier**: Tier 3 outlets generate the highest sales at **$472.1K (39.3%)**, followed by Tier 2 ($393.2K) and Tier 1 ($336.4K).
 * **Format**: Supermarket Type 1 is the high-performing layout driver, generating **$787.5K (65.5%)** of total revenue.
 * **Establishment Age**: Outlets established in **1998** generated the highest sales ($204.5K), while newer outlets established between 2000 and 2022 generated a stable ~$130K each.
 
 ---
 
-## 7. Recommendations & Business Strategies
+## 8. Recommendations & Business Strategies
 
 1. **Promote Low Fat Offerings**: Since Low Fat items contribute nearly two-thirds of total sales, increase inventory space and visibility for Low Fat SKUs across key food categories.
 2. **Optimize Tier 3 Outlets**: Tier 3 locations generate the largest share of revenue. Establish marketing campaigns or inventory assortments tailored to regional demands in these areas.
@@ -132,7 +135,7 @@ The analysis utilizes a dataset of **8,523 retail transactions** containing the 
 
 ---
 
-## 8. Project Learnings
+## 9. Project Learnings
 
 * **Interactive Dashboard Construction**: Designed and built a clean retail analysis dashboard featuring multiple slicers and KPI indicators.
 * **Data Standardization**: Handled inconsistent categorical values to build reliable data visualizations.
@@ -141,7 +144,7 @@ The analysis utilizes a dataset of **8,523 retail transactions** containing the 
 
 ---
 
-## 9. How to Run / Installation
+## 10. How to Use the Dashboard
 
 ### To view the Interactive Power BI Dashboard:
 1. Download and install [Microsoft Power BI Desktop](https://powerbi.microsoft.com/desktop/).
@@ -151,3 +154,18 @@ The analysis utilizes a dataset of **8,523 retail transactions** containing the 
 
 ### To view the Presentation Slides:
 * Open [Blinkit Analysis.pptx](Blinkit Analysis.pptx) in PowerPoint or Google Slides to review key takeaways and charts.
+
+---
+
+## 11. Future Enhancements
+
+* **Live Inventory API Integration**: Connect the Power BI dashboard directly to real-time sales APIs to enable dynamic updates.
+* **Demand Forecasting**: Implement time-series machine learning models to forecast category sales trends.
+* **Promotional Campaign Tracking**: Add attributes to track campaign efficiency on fat content preferences over time.
+
+---
+
+## 12. Contributors
+
+* **Blinkit Project Team** / *Power BI Dashboard Developer*
+* *Analysis created and structured by Antigravity AI.*
