@@ -21,10 +21,8 @@ This project features an interactive Power BI dashboard designed to analyze Blin
 ## 🛠️ Tools & Technologies
 * **Microsoft Power BI Desktop**: Used for data import, relationships modeling, and dashboard design.
 * **DAX (Data Analysis Expressions)**: Used to write custom measures for KPI aggregation (Sales, Average Sales, Rating).
-* **Microsoft PowerPoint**: Used to compile the business slide deck presentation.
-* **Git**: Used for version control.
 
 ---
 
 ## 👤 Author
-* **mishr**
+* **mishraaaryan2006**
